@@ -176,7 +176,7 @@ export function EnhancedTaskInput({ onAddTask }: EnhancedTaskInputProps) {
                   <SelectTrigger>
                     <SelectValue />
                   </SelectTrigger>
-                  <SelectContent className="bg-white dark:bg-glass text-black dark:text-white">
+                  <SelectContent className="bg-gray-900 text-white">
                     {categories.map((cat) => (
                       <SelectItem key={cat} value={cat}>{cat}</SelectItem>
                     ))}
